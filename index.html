@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pink Secure Password Generator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<div class="background-animation"></div>
+
+<header>
+<h1>
+<i class="fas fa-lock"></i>
+Pink Password Generator
+</h1>
+
+<button id="themeToggle">
+<i class="fas fa-moon"></i>
+</button>
+</header>
+
+<main>
+
+<section class="generator glass">
+
+<h2>Gerador de Senhas Seguras</h2>
+
+<div class="password-output">
+
+<textarea
+id="passwordOutput"
+readonly
+aria-label="Senha gerada">
+</textarea>
+
+<div class="action-buttons">
+<button id="generateBtn">
+<i class="fas fa-bolt"></i>
+Gerar
+</button>
+
+<button id="copyBtn">
+<i class="fas fa-copy"></i>
+Copiar
+</button>
+</div>
+
+</div>
+
+<div class="strength-section">
+
+<div class="strength-bar">
+<div id="strengthFill"></div>
+</div>
+
+<p id="strengthText">Força da senha</p>
+<p id="crackTime"></p>
+
+</div>
+
+</section>
+
+<section class="settings glass">
+
+<h2>Configurações</h2>
+
+<label>
+Comprimento:
+<span id="lengthValue">16</span>
+</label>
+
+<input
+type="range"
+id="length"
+min="4"
+max="64"
+value="16">
+
+<label>
+Quantidade de Senhas
+</label>
+
+<input
+type="number"
+id="quantity"
+min="1"
+max="20"
+value="1">
+
+<div class="checkboxes">
+
+<label><input type="checkbox" id="uppercase" checked> Maiúsculas</label>
+
+<label><input type="checkbox" id="lowercase" checked> Minúsculas</label>
+
+<label><input type="checkbox" id="numbers" checked> Números</label>
+
+<label><input type="checkbox" id="symbols" checked> Especiais</label>
+
+<label><input type="checkbox" id="exclude"> Excluir semelhantes</label>
+
+</div>
+
+</section>
+
+<section class="history glass">
+
+<h2>Histórico</h2>
+
+<ul id="historyList"></ul>
+
+<button id="clearHistory">
+Limpar Histórico
+</button>
+
+</section>
+
+<section class="tips glass">
+
+<h2>Boas Práticas de Segurança</h2>
+
+<div class="tips-grid">
+
+<div>
+<h3>Senhas Fortes</h3>
+<p>Utilize combinações longas e únicas para cada serviço.</p>
+</div>
+
+<div>
+<h3>Autenticação 2FA</h3>
+<p>Ative a autenticação em dois fatores sempre que possível.</p>
+</div>
+
+<div>
+<h3>Não Reutilize</h3>
+<p>Evite usar a mesma senha em diferentes contas.</p>
+</div>
+
+<div>
+<h3>Gerenciador</h3>
+<p>Utilize um gerenciador de senhas confiável.</p>
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<p>
+© 2026 Pink Secure Password Generator
+</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
